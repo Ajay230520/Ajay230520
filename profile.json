@@ -1,0 +1,27 @@
+{
+  "username": "Ajay230520",
+  "name": "Ajay Muniya",
+  "accent": "#5276D9",
+  "roles": ["Full-Stack Software Engineer", "AI Engineering", "M.Tech Software Engineering"],
+  "chips": ["Ahmedabad, India", "building useful things"],
+  "headlines": [
+    "I build full-stack products and practical AI tools.",
+    "Exploring machine learning, geospatial data and explainable AI.",
+    "Learning by building, researching and sharing."
+  ],
+  "about": "I'm a software developer and M.Tech Software Engineering student at L.D. College of Engineering. I work across TypeScript, React, Node.js and Python, and enjoy building useful products, developer tools and research workflows. My current research interests include groundwater modelling, spatiotemporal machine learning and explainable AI.",
+  "now": "working on groundwater ML research and developer-focused tools.",
+  "links": [
+    {"kind":"linkedin","label":"LinkedIn","handle":"Add your LinkedIn URL","url":"https://www.linkedin.com/"},
+    {"kind":"github","label":"GitHub","handle":"@Ajay230520","url":"https://github.com/Ajay230520"},
+    {"kind":"website","label":"Portfolio","handle":"ajay230520.github.io","url":"https://ajay230520.github.io/Portfolio_web/"}
+  ],
+  "work_subtitle": "research, engineering and learning in public",
+  "projects": [
+    {"repo":"groundwater-ml-research-notes","description":"Research notes for hydrogeologically informed groundwater prediction and driver analysis.","language":"Python","language_color":"#3572A5"},
+    {"repo":"webcraft-intelligence","description":"A reusable framework for planning, designing and engineering better websites.","language":"TypeScript","language_color":"#3178c6"},
+    {"repo":"AI-Agency-OS","description":"An operating system for organizing AI agency workflows and delivery.","language":"TypeScript","language_color":"#3178c6"},
+    {"repo":"computer-science-study-hub-master","description":"Structured learning resources and practical notes for computer science.","language":"Markdown","language_color":"#083fa1"}
+  ],
+  "tools": ["ts", "js", "react", "nextjs", "nodejs", "python", "mongodb", "postgres", "prisma", "docker", "git", "figma"]
+}
