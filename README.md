@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/hero.svg" width="100%" alt="Ajay Muniya — Software Developer, M.Tech Software Engineering, Ahmedabad." />
+</p>
+
 # Ajay Muniya
 
 **Software Developer · M.Tech Software Engineering**
