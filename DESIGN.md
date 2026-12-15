@@ -1,35 +1,36 @@
-# Profile design notes
+# Profile design system
 
-## Direction
+## Concept
 
-A restrained, editorial profile for a software developer and postgraduate student. The page should read like a personal introduction and project index, not a product landing page or an AI-generated portfolio template.
+A developer's working notebook: warm paper, ink, cobalt signals and a compact code-editor motif. It should feel personal and crafted, with enough visual energy to reward scrolling without burying the work.
 
 ## Palette
 
-- Warm background: `#F3EDE4`
-- Main text: `#242424`
+- Paper: `#F3EDE4`
+- Ink: `#242424`
 - Secondary text: `#625F59`
-- Single accent: `#5276D9`
-- Dividers: GitHub's native Markdown rules
+- Signal blue: `#5276D9`
+- Muted code accents: sage `#83A88B`, sand `#E5B18F`
 
-## Typography and layout
+## Composition
 
-- Use GitHub's native Markdown typography for body content.
-- Keep headings descriptive and concise.
-- Prefer short paragraphs and a simple project table over decorative cards.
-- Use one static SVG banner; no motion or decorative gradients.
-- Keep links descriptive and project claims factual.
+- A wide illustrated hero establishes identity and technical personality.
+- Project descriptions remain real Markdown/HTML text so they are searchable and readable.
+- Skills use recognizable technology icons rather than proficiency bars.
+- GitHub activity art is generated from public contribution data by the existing scheduled workflow.
+- Live stats are supplementary; project links and descriptions remain the primary proof.
 
-## Avoid
+## Motion
 
-- Glowing gradients, orbit illustrations, glassmorphism and floating shapes.
-- Repeated badges, counters and animated decorations.
-- Generic claims such as "passionate innovator" or unverified project outcomes.
-- Skill bars or percentages that imply unsupported proficiency levels.
+- Keep animation to the hero's blinking cursor/pulsing signal and the generated contribution artwork.
+- Use SVG animation so no JavaScript is required by the profile README.
+- Every animated image needs meaningful alt text and a useful static visual state.
+- Do not animate every section or use motion that distracts from project information.
 
-## Content principles
+## Content rules
 
-- Write in the first person.
-- Distinguish active learning from completed work.
-- Be transparent about research maturity and unverified results.
-- Prioritize projects with useful descriptions over vanity metrics.
+- Write in first person and keep the language natural.
+- Describe research maturity honestly; do not imply validated groundwater predictions before they exist.
+- Keep project descriptions tied to what the repositories actually contain.
+- Avoid fake metrics, skill percentages, generic claims and excessive badge collections.
+- Keep external widgets optional and avoid depending on them for essential information.
