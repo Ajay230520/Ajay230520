@@ -19,13 +19,13 @@
 
 ## What I'm working on
 
-- **HydroLab** — hydrogeologically informed spatiotemporal machine learning for groundwater-level anomaly prediction and driver analysis.
+- **Groundwater ML Research Notes** — an early-stage research workspace for groundwater-level forecasting, hydrogeological context and explainable AI. The dataset and modelling feasibility are still being evaluated.
 - **Webcraft Intelligence** — a practical framework for designing and engineering thoughtful web experiences.
 - **AI Agency OS** — exploring systems and workflows for delivering AI-enabled services.
 - **Computer Science Study Hub** — structured technical notes, practicals and revision resources.
 
 <p align="center">
-  <a href="https://github.com/Ajay230520/hydrolab"><img src="assets/project-1.svg" width="49%" alt="HydroLab — groundwater research" /></a>
+  <a href="https://github.com/Ajay230520/groundwater-ml-research-notes"><img src="assets/project-1.svg" width="49%" alt="Groundwater ML Research Notes — groundwater research" /></a>
   <a href="https://github.com/Ajay230520/webcraft-intelligence"><img src="assets/project-2.svg" width="49%" alt="Webcraft Intelligence — web engineering" /></a>
   <a href="https://github.com/Ajay230520/AI-Agency-OS"><img src="assets/project-3.svg" width="49%" alt="AI Agency OS — workflow systems" /></a>
   <a href="https://github.com/Ajay230520/computer-science-study-hub-master"><img src="assets/project-4.svg" width="49%" alt="Computer Science Study Hub — learning resources" /></a>
