@@ -5,7 +5,6 @@
 <div align="center">
   <a href="https://portfolio-ajays-projects-508f9347.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-5276D9?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/ajay-muniya/"><img src="https://img.shields.io/badge/LinkedIn-Connect-242424?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:ajaymuniya.dev@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hello-625F59?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 </div>
 
 <br/>
